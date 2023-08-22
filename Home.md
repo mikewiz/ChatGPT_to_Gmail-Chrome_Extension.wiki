@@ -1,4 +1,5 @@
-![Icon - Chrome Extension](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension/blob/main/icons/1/icon128.png?raw=true) # Chrome Extension for GPT ‐ Enhanced Gmail Responses
+![Icon - Chrome Extension](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension/blob/main/icons/1/icon128.png?raw=true) 
+# Chrome Extension for GPT ‐ Enhanced Gmail Responses
 
 ## 1. Initialization & Setup
 - **API Key Check**: 
