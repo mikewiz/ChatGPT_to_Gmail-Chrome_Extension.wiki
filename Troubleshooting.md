@@ -14,7 +14,7 @@ Experiencing issues with the ChatGPT to Gmail Chrome Extension? This guide aims 
 
 1. **Refresh the Gmail page**: Sometimes, a simple page refresh can resolve minor glitches.
 2. **Restart your browser**: Ensure all browser windows are closed before restarting.
-3. **Update the extension**: Check the [Chrome Web Store](chrome://extensions/) for any available updates.
+3. **Update the extension**: Check the [Chrome Extensions](chrome://extensions/) for any available updates.
 
 ## Extension not appearing in Gmail
 
@@ -30,7 +30,7 @@ Experiencing issues with the ChatGPT to Gmail Chrome Extension? This guide aims 
 
 ## Chrome
 
-- **Update your browser**: Ensure you're using the latest version of Chrome.
+- **[Update your browser](chrome://settings/help)**: Ensure you're using the latest version of Chrome.
 - **Disable conflicting extensions**: Some extensions might interfere with the functionality of others.
 
 ## Firefox (if applicable)
