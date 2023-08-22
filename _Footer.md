@@ -3,10 +3,10 @@
 ### Quick Links
 
 - [Home](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension/wiki/Home)
-- [Installation Guide](https://github.com/YourRepoName/wiki/Installation-Guide)
-- [FAQs](https://github.com/YourRepoName/wiki/FAQs)
-- [Troubleshooting](https://github.com/YourRepoName/wiki/Troubleshooting)
-- [Contribute](https://github.com/YourRepoName)
+- [Installation Guide](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension/wiki/Home/wiki#1-initialization--setup)
+- [FAQs](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension/wiki/FAQs)
+- [Troubleshooting](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension/wiki/Troubleshooting)
+- [Contribute](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension)
 
 ### Stay Connected
 
