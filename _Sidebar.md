@@ -9,7 +9,7 @@
 - [Contribution Guidelines](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension/wiki/Contribution-Guidelines)
 - [Code of Conduct](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension/wiki/Code-of-Conduct)
 
-## External Links
+# External Links
 
 - [Repository](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension)
 - [Issues](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension/issues)
