@@ -1,4 +1,4 @@
-# Chrome Extension for GPT‐Enhanced Gmail Responses
+# Chrome Extension for GPT ‐ Enhanced Gmail Responses
 
 ## 1. Initialization & Setup
 - **API Key Check**: 
