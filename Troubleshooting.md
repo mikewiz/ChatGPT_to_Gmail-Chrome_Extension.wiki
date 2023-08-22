@@ -45,7 +45,7 @@ Experiencing issues with the ChatGPT to Gmail Chrome Extension? This guide aims 
 
 # Reporting New Issues
 
-If you've gone through the above steps and are still facing issues, please report them. Use the [issue template](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension/wiki/New-Issue-Template) to provide detailed information.
+If you've gone through the above steps and are still facing issues, please report them. Use the [issue template](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension/wiki/Issue-Template) to provide detailed information.
 
 # Contact Support
 
