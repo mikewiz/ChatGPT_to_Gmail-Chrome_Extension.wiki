@@ -1,3 +1,5 @@
+# Chrome Extension for GPT‐Enhanced Gmail Responses
+
 ## 1. Initialization & Setup
 - **API Key Check**: 
   - When the Chrome extension is loaded, it checks if the user has set their OpenAI API key in Chrome's storage.
