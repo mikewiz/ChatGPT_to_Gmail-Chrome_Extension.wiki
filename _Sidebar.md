@@ -2,7 +2,7 @@
 
 - [Home](wiki/Home)
 - [Installation Guide](wiki/Home/wiki#1-initialization--setup)
-- [User Manual](wiki/User-Manual)
+- [User Manual](wiki/Home/wiki#2-interaction-with-gmail)
 - [Troubleshooting](wiki/Troubleshooting)
 - [FAQs](wiki/FAQs)
 - [Security Policy](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension/security/policy)
