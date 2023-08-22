@@ -1,6 +1,6 @@
 Experiencing issues with the ChatGPT to Gmail Chrome Extension? This guide aims to help you identify common problems and their solutions.
 
-# Table of Contents
+## Table of Contents
 
 - [Common Issues](#common-issues)
 - [Browser-specific Issues](#browser-specific-issues)
@@ -8,45 +8,45 @@ Experiencing issues with the ChatGPT to Gmail Chrome Extension? This guide aims 
 - [Reporting New Issues](#reporting-new-issues)
 - [Contact Support](#contact-support)
 
-# Common Issues
+## Common Issues
 
-## Extension not loading or responding
+### Extension not loading or responding
 
 1. **Refresh the Gmail page**: Sometimes, a simple page refresh can resolve minor glitches.
 2. **Restart your browser**: Ensure all browser windows are closed before restarting.
-3. **Update the extension**: Check the [Chrome Extensions](chrome://extensions/) for any available updates.
+3. **Update the extension**: Navigate to `chrome://extensions/` (copy and paste this into your browser's address bar) to check for any available updates for the extension.
 
-## Extension not appearing in Gmail
+### Extension not appearing in Gmail
 
 1. **Check extension status**: Ensure the extension is enabled in your browser's extension settings.
 2. **Clear browser cache**: Old cached data can sometimes cause conflicts.
 
-## GPT responses not generating
+### GPT responses not generating
 
 1. **Check your internet connection**: Ensure you have a stable internet connection.
 2. **API Limitations**: There might be rate limits or other restrictions on the GPT API.
 
-# Browser-specific Issues
+## Browser-specific Issues
 
-## Chrome
+### Chrome
 
-- **[Update your browser](chrome://settings/help)**: Ensure you're using the latest version of Chrome.
+- **Update your browser**: Navigate to `chrome://settings/help` (copy and paste this into your browser's address bar) to ensure you're using the latest version of Chrome.
 - **Disable conflicting extensions**: Some extensions might interfere with the functionality of others.
 
-## Firefox (if applicable)
+### Firefox (if applicable)
 
 - **Update your browser**: Ensure you're using the latest version of Firefox.
 - **Check browser permissions**: Ensure Firefox has the necessary permissions to run the extension.
 
-# Extension Settings
+## Extension Settings
 
 1. **Reset to default settings**: Sometimes, custom settings can cause conflicts. Try resetting to the default settings.
 2. **Check API keys**: If the extension requires API keys, ensure they are correctly entered and valid.
 
-# Reporting New Issues
+## Reporting New Issues
 
 If you've gone through the above steps and are still facing issues, please report them. Use the [issue template](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension/wiki/Issue-Template) to provide detailed information.
 
-# Contact Support
+## Contact Support
 
 For further assistance, reach out to our support team at [mpflint2@gmail.com].
