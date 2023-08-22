@@ -6,7 +6,7 @@
 - [Troubleshooting](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension/wiki/Home/Troubleshooting)
 - [FAQs](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension/wiki/Home/FAQs)
 - [Security Policy](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension/security/policy)
-- [Contribution Guidelines](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension/wiki/Home/Contribution-Guidelines)
+- [Contribution Guidelines](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension/wiki/Contribution-Guidelines)
 
 ## External Links
 
