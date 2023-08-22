@@ -1,1 +1,56 @@
-Troubleshooting
+Experiencing issues with the ChatGPT to Gmail Chrome Extension? This guide aims to help you identify common problems and their solutions.
+
+# Table of Contents
+
+- [Common Issues](#common-issues)
+- [Browser-specific Issues](#browser-specific-issues)
+- [Extension Settings](#extension-settings)
+- [Reporting New Issues](#reporting-new-issues)
+- [Contact Support](#contact-support)
+
+# Common Issues
+
+## Extension not loading or responding
+
+1. **Refresh the Gmail page**: Sometimes, a simple page refresh can resolve minor glitches.
+2. **Restart your browser**: Ensure all browser windows are closed before restarting.
+3. **Update the extension**: Check the [Chrome Web Store](LINK_TO_EXTENSION_ON_CHROME_STORE) for any available updates.
+
+## Extension not appearing in Gmail
+
+1. **Check extension status**: Ensure the extension is enabled in your browser's extension settings.
+2. **Clear browser cache**: Old cached data can sometimes cause conflicts.
+
+## GPT responses not generating
+
+1. **Check your internet connection**: Ensure you have a stable internet connection.
+2. **API Limitations**: There might be rate limits or other restrictions on the GPT API.
+
+# Browser-specific Issues
+
+## Chrome
+
+- **Update your browser**: Ensure you're using the latest version of Chrome.
+- **Disable conflicting extensions**: Some extensions might interfere with the functionality of others.
+
+## Firefox (if applicable)
+
+- **Update your browser**: Ensure you're using the latest version of Firefox.
+- **Check browser permissions**: Ensure Firefox has the necessary permissions to run the extension.
+
+# Extension Settings
+
+1. **Reset to default settings**: Sometimes, custom settings can cause conflicts. Try resetting to the default settings.
+2. **Check API keys**: If the extension requires API keys, ensure they are correctly entered and valid.
+
+# Reporting New Issues
+
+If you've gone through the above steps and are still facing issues, please report them. Use the [issue template](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension/wiki/New-Issue-Template) to provide detailed information.
+
+# Contact Support
+
+For further assistance, reach out to our support team at [mpflint2@gmail.com].
+
+---
+
+**Note**: Replace placeholders like `LINK_TO_EXTENSION_ON_CHROME_STORE` with actual links or information relevant to your project.
