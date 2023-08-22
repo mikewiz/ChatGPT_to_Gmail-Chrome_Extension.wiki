@@ -18,13 +18,13 @@ Experiencing issues with the ChatGPT to Gmail Chrome Extension? This guide aims 
 
 ### Extension not appearing in Gmail
 
-1. **Check extension status**: Ensure the extension is enabled in your browser's extension settings.
-2. **Clear browser cache**: Old cached data can sometimes cause conflicts.
+1. **Check extension status**: Ensure the extension is enabled in your browser's [Extension Settings](chrome://extensions/).
+2. **Clear browser cache**: Old cached data can sometimes cause conflicts [Clear Browser Data](chrome://settings/clearBrowserData).
 
 ### GPT responses not generating
 
 1. **Check your internet connection**: Ensure you have a stable internet connection.
-2. **API Limitations**: There might be rate limits or other restrictions on the GPT API.
+2. **API Limitations**: There might be [Rate Limits](https://platform.openai.com/docs/guides/rate-limits/overview) or other restrictions on the GPT API.
 
 ## Browser-specific Issues
 
