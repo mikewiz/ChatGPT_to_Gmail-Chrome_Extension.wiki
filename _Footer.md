@@ -1,5 +1,5 @@
 <details>
-<summary><strong>🔽</strong></summary>
+<summary><strong></strong></summary>
 
 ---
 
