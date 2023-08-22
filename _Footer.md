@@ -1,5 +1,5 @@
 <details>
-<summary><strong>🔽 Footer</strong></summary>
+<summary><strong>🔽</strong></summary>
 
 ---
 
