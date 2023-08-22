@@ -1,5 +1,3 @@
-# Contribution Guidelines
-
 Thank you for your interest in contributing to the ChatGPT to Gmail Extension! We value your contributions and want to ensure that the process is smooth and beneficial for everyone involved. Please take a moment to read through these guidelines before submitting any contributions.
 
 ## Table of Contents
@@ -58,8 +56,8 @@ If your contribution changes the functionality or user interface, please update 
 
 ## Community
 
-Join our community discussions on [Gitter](LINK_TO_GITTER) or [Discord](LINK_TO_DISCORD). We value your feedback and insights!
+Join our community discussions on [Discord](LINK_TO_DISCORD). We value your feedback and insights!
 
 ---
 
-**Note**: Replace placeholders like `LINK_TO_CODE_OF_CONDUCT`, `LINK_TO_ISSUE_TEMPLATE`, `LINK_TO_GITTER`, and `LINK_TO_DISCORD` with actual links relevant to your project. Adjust sections as needed to fit the specifics of your project and community.
+**Note**: Replace placeholders like `LINK_TO_CODE_OF_CONDUCT`, `LINK_TO_ISSUE_TEMPLATE`, `LINK_TO_TELEGRAM` with actual links relevant to your project. Adjust sections as needed to fit the specifics of your project and community.
