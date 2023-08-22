@@ -1,5 +1,3 @@
-## **Integration of GPT with Gmail through the Chrome Extension**
-
 ### 1. **Initialization & Setup**
 - **API Key Check**: When the Chrome extension is loaded, it checks if the user has set their OpenAI API key in Chrome's storage. If not, the user is notified and prompted to set it via the extension's options page.
 - **Script Initialization**: The extension initializes various scripts, including those that interact with Gmail's interface and those that communicate with GPT.
