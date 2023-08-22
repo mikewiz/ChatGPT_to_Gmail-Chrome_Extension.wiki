@@ -56,8 +56,8 @@ If your contribution changes the functionality or user interface, please update 
 
 ## Community
 
-Join our community discussions on [Telegram](LINK_TO_TELEGRAM). We value your feedback and insights!
+Join our community discussions on [Telegram](https://t.me/ChatGPTtoGmailChromeExtension). We value your feedback and insights!
 
 ---
 
-**Note**: Replace placeholders like `LINK_TO_CODE_OF_CONDUCT`, `LINK_TO_ISSUE_TEMPLATE`, and `LINK_TO_TELEGRAM` with actual links relevant to your project. Adjust sections as needed to fit the specifics of your project and community.
+**Note**: Replace placeholders like `LINK_TO_CODE_OF_CONDUCT`, `LINK_TO_ISSUE_TEMPLATE`
