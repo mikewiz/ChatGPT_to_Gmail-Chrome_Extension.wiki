@@ -1,7 +1,7 @@
 # ChatGPT to Gmail Extension
 
 - [Home](wiki/Home)
-- [Installation Guide](wiki/Installation-Guide)
+- [Installation Guide](wiki/Home/wiki#1-initialization--setup)
 - [User Manual](wiki/User-Manual)
 - [Troubleshooting](wiki/Troubleshooting)
 - [FAQs](wiki/FAQs)
