@@ -23,7 +23,7 @@ Experiencing issues with the ChatGPT to Gmail Chrome Extension? This guide aims 
 
 ### GPT responses not generating
 
-1. **Check your internet connection**: Ensure you have a stable internet connection.
+1. **Check your internet connection**: Ensure you have a stable [internet connection](https://www.speedtest.net/).
 2. **API Limitations**: There might be [Rate Limits](https://platform.openai.com/docs/guides/rate-limits/overview) or other restrictions on the GPT API.
 
 ## Browser-specific Issues
