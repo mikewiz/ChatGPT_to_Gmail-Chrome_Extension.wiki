@@ -57,7 +57,3 @@ If your contribution changes the functionality or user interface, please update 
 ## Community
 
 Join our community discussions on [Telegram](https://t.me/ChatGPTtoGmailChromeExtension). We value your feedback and insights!
-
----
-
-**Note**: Replace placeholders like `LINK_TO_CODE_OF_CONDUCT`, `LINK_TO_ISSUE_TEMPLATE`
