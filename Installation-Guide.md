@@ -1,0 +1,1 @@
+[Installation Guide](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension/wiki#1-initialization--setup)
