@@ -14,33 +14,33 @@ Experiencing issues with the ChatGPT to Gmail Chrome Extension? This guide aims 
 
 1. **Refresh the Gmail page**: Sometimes, a simple page refresh can resolve minor glitches.
 2. **Restart your browser**: Ensure all browser windows are closed before restarting.
-3. **Update the extension**: Navigate to `chrome://extensions/` (copy and paste this into your browser's address bar) to check for any available updates for the extension.
+3. **Update the extension**: Navigate to [Extension Settings](chrome://extensions/) and ensure you have the latest version of the extension. (To access Extension Settings, copy and paste `chrome://extensions/` into your browser's address bar.)
 
 ### Extension not appearing in Gmail
 
-1. **Check extension status**: Ensure the extension is enabled in your browser. Navigate to `chrome://extensions/` (copy and paste this into your browser's address bar) to check.
-2. **Clear browser cache**: Old cached data can sometimes cause conflicts. Navigate to `chrome://settings/clearBrowserData` (copy and paste this into your browser's address bar) to clear.
+1. **Check extension status**: Ensure the extension is enabled. Navigate to [Extension Settings](chrome://extensions/) to check. (To access Extension Settings, copy and paste `chrome://extensions/` into your browser's address bar.)
+2. **Clear browser cache**: Old cached data can sometimes cause conflicts. Navigate to [Clear Browser Data](chrome://settings/clearBrowserData) to clear.
 
 ### GPT responses not generating
 
-1. **Check your internet connection**: Ensure you have a stable [internet connection](https://www.speedtest.net/).
+1. **Check your internet connection**: Ensure you have a stable internet connection.
 2. **API Limitations**: There might be [Rate Limits](https://platform.openai.com/docs/guides/rate-limits/overview) or other restrictions on the GPT API.
 
 ## Browser-specific Issues
 
 ### Chrome
 
-- **Update your browser**: Navigate to `chrome://settings/help` (copy and paste this into your browser's address bar) to ensure you're using the latest version of Chrome.
+- **Update your browser**: Navigate to [Latest Version](chrome://settings/help) to ensure you're using the latest version of Chrome.
 - **Disable conflicting extensions**: Some extensions might interfere with the functionality of others.
 
 ### Firefox (if applicable)
 
-- **Update your browser**: Ensure you're using the latest version of Firefox.
+- **Update your browser**: Ensure you're using the [Latest Version](about:preferences) of Firefox.
 - **Check browser permissions**: Ensure Firefox has the necessary permissions to run the extension.
 
 ## Extension Settings
 
-1. **Reset to default settings**: Sometimes, custom settings can cause conflicts. Navigate to `chrome://extensions/` (copy and paste this into your browser's address bar) to reset.
+1. **Reset to default settings**: Sometimes, custom settings can cause conflicts. Navigate to [Extension Settings](chrome://extensions/) to reset. (To access Extension Settings, copy and paste `chrome://extensions/` into your browser's address bar.)
 2. **Check API keys**: If the extension requires API keys, ensure they are correctly entered and valid.
 
 ## Reporting New Issues
