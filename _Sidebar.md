@@ -1,7 +1,3 @@
-Certainly! Here's the updated sidebar page with the "New Issue Template" and "Code of Conduct" pages added:
-
----
-
 # ChatGPT to Gmail Extension
 
 - [Home](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension/wiki/Home)
