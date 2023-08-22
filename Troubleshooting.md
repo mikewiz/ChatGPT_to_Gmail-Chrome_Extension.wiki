@@ -35,7 +35,7 @@ Experiencing issues with the ChatGPT to Gmail Chrome Extension? This guide aims 
 
 ### Firefox (if applicable)
 
-- **Update your browser**: Ensure you're using the [Latest Version](about:preferences) of Firefox.
+- **Update your browser**: Ensure you're using the [Latest Version](about:preferences) of Firefox. (To check the latest version, copy and paste `about:preferences` into your browser's address bar.)
 - **Check browser permissions**: Ensure Firefox has the necessary permissions to run the extension.
 
 ## Extension Settings
