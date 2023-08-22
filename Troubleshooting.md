@@ -41,7 +41,7 @@ Experiencing issues with the ChatGPT to Gmail Chrome Extension? This guide aims 
 ## Extension Settings
 
 1. **Reset to default settings**: Sometimes, custom settings can cause conflicts. Navigate to [Extension Settings](chrome://extensions/) to reset. (To access Extension Settings, copy and paste `chrome://extensions/` into your browser's address bar.)
-2. **Check API keys**: If the extension requires API keys, ensure they are correctly entered and valid.
+2. **Check API keys**: If the extension requires [API Keys](https://platform.openai.com/account/api-keys), ensure they are correctly entered and valid.
 
 ## Reporting New Issues
 
