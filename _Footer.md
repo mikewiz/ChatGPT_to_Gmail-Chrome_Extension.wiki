@@ -10,7 +10,7 @@
 
 ### Stay Connected
 
-- **GitHub**: [ChatGPT_to_Gmail-Chrome_Extension](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension)
+- **GitHub**: [mikewiz](https://github.com/mikewiz)
 - **Email**: [mpflint2@gmail.com](mailto:mpflint2@gmail.com)
 
 ### License
