@@ -12,7 +12,7 @@ Thank you for your interest in contributing to the ChatGPT to Gmail Extension! W
 
 ## Code of Conduct
 
-By participating in this project, you are expected to uphold our [Code of Conduct](LINK_TO_CODE_OF_CONDUCT). Please ensure you are familiar with it.
+By participating in this project, you are expected to uphold our [Code of Conduct](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension/wiki/Code-of-Conduct). Please ensure you are familiar with it.
 
 ## Getting Started
 
