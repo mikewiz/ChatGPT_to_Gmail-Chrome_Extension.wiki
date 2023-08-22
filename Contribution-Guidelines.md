@@ -40,7 +40,7 @@ By participating in this project, you are expected to uphold our [Code of Conduc
 
 ## Issue Reporting
 
-- Use the [issue template](LINK_TO_ISSUE_TEMPLATE) when reporting bugs or requesting features.
+- Use the [issue template](https://github.com/mikewiz/ChatGPT_to_Gmail-Chrome_Extension/wiki/Issue-Template) when reporting bugs or requesting features.
 - Be as descriptive as possible, and include any relevant details (OS, browser version, etc.).
 - Check existing issues to avoid duplicates.
 
